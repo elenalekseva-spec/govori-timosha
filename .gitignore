@@ -5,3 +5,4 @@ playwright-report/
 *.tsbuildinfo
 .pnpm-store/
 font-source.css
+source-assets/

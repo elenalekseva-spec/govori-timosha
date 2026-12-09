@@ -1,0 +1,254 @@
+[
+  {
+    "id": "mascot_hello",
+    "category": "mascot",
+    "label": "Приветствие",
+    "path": "mascot/hello.webp"
+  },
+  {
+    "id": "mascot_happy",
+    "category": "mascot",
+    "label": "Радость",
+    "path": "mascot/happy.webp"
+  },
+  {
+    "id": "mascot_trailer",
+    "category": "mascot",
+    "label": "Прицеп",
+    "path": "mascot/trailer.webp"
+  },
+  {
+    "id": "mascot_speak",
+    "category": "mascot",
+    "label": "Говорит",
+    "path": "mascot/speak.webp"
+  },
+  {
+    "id": "mascot_listen",
+    "category": "mascot",
+    "label": "Слушает",
+    "path": "mascot/listen.webp"
+  },
+  {
+    "id": "mascot_goodbye",
+    "category": "mascot",
+    "label": "Прощание",
+    "path": "mascot/goodbye.webp"
+  },
+  {
+    "id": "animals_cow",
+    "category": "animals",
+    "label": "Корова",
+    "path": "animals/cow.webp"
+  },
+  {
+    "id": "animals_cat",
+    "category": "animals",
+    "label": "Кошка",
+    "path": "animals/cat.webp"
+  },
+  {
+    "id": "animals_dog",
+    "category": "animals",
+    "label": "Собака",
+    "path": "animals/dog.webp"
+  },
+  {
+    "id": "animals_sheep",
+    "category": "animals",
+    "label": "Овечка",
+    "path": "animals/sheep.webp"
+  },
+  {
+    "id": "animals_duck",
+    "category": "animals",
+    "label": "Утка",
+    "path": "animals/duck.webp"
+  },
+  {
+    "id": "animals_horse",
+    "category": "animals",
+    "label": "Лошадь",
+    "path": "animals/horse.webp"
+  },
+  {
+    "id": "transport_car",
+    "category": "transport",
+    "label": "Машина",
+    "path": "transport/car.webp"
+  },
+  {
+    "id": "transport_tractor",
+    "category": "transport",
+    "label": "Трактор",
+    "path": "transport/tractor.webp"
+  },
+  {
+    "id": "transport_bus",
+    "category": "transport",
+    "label": "Автобус",
+    "path": "transport/bus.webp"
+  },
+  {
+    "id": "transport_truck",
+    "category": "transport",
+    "label": "Грузовик",
+    "path": "transport/truck.webp"
+  },
+  {
+    "id": "transport_train",
+    "category": "transport",
+    "label": "Поезд",
+    "path": "transport/train.webp"
+  },
+  {
+    "id": "transport_plane",
+    "category": "transport",
+    "label": "Самолёт",
+    "path": "transport/plane.webp"
+  },
+  {
+    "id": "food_tea",
+    "category": "food",
+    "label": "Чай",
+    "path": "food/tea.webp"
+  },
+  {
+    "id": "food_bread",
+    "category": "food",
+    "label": "Хлеб",
+    "path": "food/bread.webp"
+  },
+  {
+    "id": "food_apple",
+    "category": "food",
+    "label": "Яблоко",
+    "path": "food/apple.webp"
+  },
+  {
+    "id": "food_banana",
+    "category": "food",
+    "label": "Банан",
+    "path": "food/banana.webp"
+  },
+  {
+    "id": "food_milk",
+    "category": "food",
+    "label": "Молоко",
+    "path": "food/milk.webp"
+  },
+  {
+    "id": "food_porridge",
+    "category": "food",
+    "label": "Каша",
+    "path": "food/porridge.webp"
+  },
+  {
+    "id": "toys_ball",
+    "category": "toys",
+    "label": "Мяч",
+    "path": "toys/ball.webp"
+  },
+  {
+    "id": "toys_teddy",
+    "category": "toys",
+    "label": "Мишка",
+    "path": "toys/teddy.webp"
+  },
+  {
+    "id": "toys_blocks",
+    "category": "toys",
+    "label": "Кубики",
+    "path": "toys/blocks.webp"
+  },
+  {
+    "id": "toys_stacking_rings",
+    "category": "toys",
+    "label": "Пирамидка",
+    "path": "toys/stacking_rings.webp"
+  },
+  {
+    "id": "toys_doll",
+    "category": "toys",
+    "label": "Кукла",
+    "path": "toys/doll.webp"
+  },
+  {
+    "id": "toys_drum",
+    "category": "toys",
+    "label": "Барабан",
+    "path": "toys/drum.webp"
+  },
+  {
+    "id": "actions_sleep",
+    "category": "actions",
+    "label": "Спит",
+    "path": "actions/sleep.webp"
+  },
+  {
+    "id": "actions_eat",
+    "category": "actions",
+    "label": "Ест",
+    "path": "actions/eat.webp"
+  },
+  {
+    "id": "actions_drink",
+    "category": "actions",
+    "label": "Пьёт",
+    "path": "actions/drink.webp"
+  },
+  {
+    "id": "actions_run",
+    "category": "actions",
+    "label": "Бежит",
+    "path": "actions/run.webp"
+  },
+  {
+    "id": "actions_jump",
+    "category": "actions",
+    "label": "Прыгает",
+    "path": "actions/jump.webp"
+  },
+  {
+    "id": "actions_build",
+    "category": "actions",
+    "label": "Строит",
+    "path": "actions/build.webp"
+  },
+  {
+    "id": "topics_animals",
+    "category": "topics",
+    "label": "Животные",
+    "path": "topics/animals.webp"
+  },
+  {
+    "id": "topics_nature",
+    "category": "topics",
+    "label": "Природа",
+    "path": "topics/nature.webp"
+  },
+  {
+    "id": "topics_hygiene",
+    "category": "topics",
+    "label": "Гигиена",
+    "path": "topics/hygiene.webp"
+  },
+  {
+    "id": "topics_clothes",
+    "category": "topics",
+    "label": "Одежда",
+    "path": "topics/clothes.webp"
+  },
+  {
+    "id": "topics_family",
+    "category": "topics",
+    "label": "Семья",
+    "path": "topics/family.webp"
+  },
+  {
+    "id": "topics_emotions",
+    "category": "topics",
+    "label": "Эмоции",
+    "path": "topics/emotions.webp"
+  }
+]
